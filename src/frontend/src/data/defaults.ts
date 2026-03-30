@@ -12,7 +12,7 @@ import type {
 export const defaultHero: HeroContent = {
   headline: "TRANSFORM YOUR BODY,\nTRANSFORM YOUR LIFE",
   subtext:
-    "Push your limits. Break your barriers. Join Iron Forge Gym and unleash the athlete within. World-class equipment, elite trainers, zero excuses.",
+    "Push your limits. Break your barriers. Join Siidhu Fitness and unleash the athlete within. World-class equipment, elite trainers, zero excuses.",
   ctaPrimary: "Join Now",
   ctaSecondary: "Get Started",
   imageUrl: "/assets/generated/hero-athlete.dim_800x900.jpg",
@@ -21,7 +21,7 @@ export const defaultHero: HeroContent = {
 export const defaultAbout: AboutContent = {
   heading: "ABOUT US",
   description:
-    "Iron Forge Gym was founded in 2014 with one mission: to provide an elite training environment for athletes and fitness enthusiasts of all levels. We believe in the transformative power of fitness — not just for the body, but for the mind and spirit.",
+    "Siidhu Fitness was founded in 2014 with one mission: to provide an elite training environment for athletes and fitness enthusiasts of all levels. We believe in the transformative power of fitness — not just for the body, but for the mind and spirit.",
   mission:
     "To empower every member to reach their peak physical and mental performance through world-class facilities and expert coaching.",
   vision:
@@ -165,7 +165,7 @@ export const defaultTrainers: TrainersContent = {
 
 export const defaultGallery: GalleryContent = {
   heading: "GALLERY",
-  subheading: "Inside Iron Forge Gym",
+  subheading: "Inside Siidhu Fitness",
   items: [
     {
       id: "g1",
@@ -208,7 +208,7 @@ export const defaultTestimonials: TestimonialsContent = {
       id: "tm1",
       name: "James Rodriguez",
       review:
-        "Iron Forge completely changed my life. In 6 months I lost 40lbs and gained more confidence than I ever thought possible. Marcus pushed me to limits I didn't know I had.",
+        "Siidhu Fitness completely changed my life. In 6 months I lost 40lbs and gained more confidence than I ever thought possible. Marcus pushed me to limits I didn't know I had.",
       rating: 5,
       result: "Lost 40lbs in 6 months",
     },
@@ -216,7 +216,7 @@ export const defaultTestimonials: TestimonialsContent = {
       id: "tm2",
       name: "Amanda Torres",
       review:
-        "The trainers here are absolutely world-class. Sarah's HIIT classes are brutal in the best way possible. I've tried 5 gyms in this city and nothing comes close to Iron Forge.",
+        "The trainers here are absolutely world-class. Sarah's HIIT classes are brutal in the best way possible. I've tried 5 gyms in this city and nothing comes close to Siidhu Fitness.",
       rating: 5,
       result: "Competed in her first triathlon",
     },

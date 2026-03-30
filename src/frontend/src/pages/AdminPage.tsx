@@ -889,7 +889,7 @@ export default function AdminPage() {
               ADMIN PANEL
             </h1>
             <p className="text-muted-foreground text-sm">
-              Iron Forge Gym — Content Management
+              Siidhu Fitness — Content Management
             </p>
           </div>
           <Button

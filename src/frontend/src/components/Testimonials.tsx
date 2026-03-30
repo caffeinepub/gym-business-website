@@ -73,7 +73,7 @@ export default function Testimonials({
                 <div>
                   <p className="text-white text-sm font-bold">{item.name}</p>
                   <p className="text-muted-foreground text-xs">
-                    Iron Forge Member
+                    Siidhu Fitness Member
                   </p>
                 </div>
               </div>

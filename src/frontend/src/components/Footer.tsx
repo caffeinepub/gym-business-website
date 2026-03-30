@@ -99,7 +99,7 @@ export default function Footer() {
 
         <div className="mt-12 pt-8 border-t border-gym-border flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-sm">
-            &copy; {year} Iron Forge Gym. All rights reserved.
+            &copy; {year} Siidhu Fitness. All rights reserved.
           </p>
           <p className="text-muted-foreground text-sm">
             Built with ❤️ using{" "}

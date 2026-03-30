@@ -91,7 +91,7 @@ export default function About({ content = defaultAbout }: AboutProps) {
             <div className="relative">
               <img
                 src={content.imageUrl}
-                alt="Iron Forge Gym facilities"
+                alt="Siidhu Fitness facilities"
                 className="w-full h-[450px] object-cover rounded-sm"
               />
               <div className="absolute -bottom-4 -left-4 right-4 top-4 border border-gym-red/30 rounded-sm -z-10" />

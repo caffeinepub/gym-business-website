@@ -178,7 +178,7 @@ export default function Contact({ content = defaultContact }: ContactProps) {
                   <MapPin className="w-5 h-5 text-white" />
                 </div>
                 <div className="text-center">
-                  <p className="text-white text-sm font-bold">Iron Forge Gym</p>
+                  <p className="text-white text-sm font-bold">Siidhu Fitness</p>
                   <p className="text-muted-foreground text-xs mt-1">
                     1247 Iron Street, NY 10001
                   </p>
