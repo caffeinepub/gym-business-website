@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.375rem;
+    /* Dark gym theme - always dark */
+    --background: 0.1 0 0;
+    --foreground: 0.96 0 0;
+    --card: 0.13 0 0;
+    --card-foreground: 0.96 0 0;
+    --popover: 0.16 0 0;
+    --popover-foreground: 0.96 0 0;
+    --primary: 0.5 0.2 27;
+    --primary-foreground: 0.98 0 0;
+    --secondary: 0.2 0 0;
+    --secondary-foreground: 0.96 0 0;
+    --muted: 0.18 0 0;
+    --muted-foreground: 0.65 0 0;
+    --accent: 0.5 0.2 27;
+    --accent-foreground: 0.98 0 0;
+    --destructive: 0.5 0.2 27;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.22 0 0;
+    --input: 0.22 0 0;
+    --ring: 0.5 0.2 27;
+    --gym-red: 0.5 0.2 27;
+    --gym-red-dark: 0.38 0.16 27;
+    --gym-red-glow: 0.55 0.22 27;
+    --chart-1: 0.5 0.2 27;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.13 0 0;
+    --sidebar-foreground: 0.96 0 0;
+    --sidebar-primary: 0.5 0.2 27;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.18 0 0;
+    --sidebar-accent-foreground: 0.96 0 0;
+    --sidebar-border: 0.22 0 0;
+    --sidebar-ring: 0.5 0.2 27;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "General Sans", "Inter", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Anton", "Impact", sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gym-red {
+    color: oklch(var(--gym-red));
+  }
+  .bg-gym-red {
+    background-color: oklch(var(--gym-red));
+  }
+  .border-gym-red {
+    border-color: oklch(var(--gym-red));
+  }
+  .hover\:bg-gym-red:hover {
+    background-color: oklch(var(--gym-red));
+  }
+  .hover\:text-gym-red:hover {
+    color: oklch(var(--gym-red));
+  }
+  .shadow-gym-red {
+    box-shadow: 0 0 20px oklch(var(--gym-red) / 0.4);
+  }
+  .glow-red {
+    box-shadow: 0 0 30px oklch(var(--gym-red) / 0.35), 0 0 60px
+      oklch(var(--gym-red) / 0.15);
+  }
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease-out forwards;
+  }
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
